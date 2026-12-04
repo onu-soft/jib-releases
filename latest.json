@@ -1,19 +1,19 @@
 {
-  "version": "0.2.6",
-  "notes": "\n- **단축키 안내가 덜 넓게** 창 정렬처럼 단축키가 많은 갈래는 공통 키(`⌃⌥`)를 한 번만 적고 창 자리 그림으로 보여 줘, 안내 칸이 두 단을 넘지 않습니다. 더 많아지면 갈래를 한 줄로 접고 전부는 설정 › 단축키에서 봅니다.",
-  "pub_date": "2026-11-26T15:08:45Z",
+  "version": "0.2.7",
+  "notes": "\n- **일정 여러 날 한 번에** 날짜 칩을 `⌘` 누른 채 누르면 여러 날에 같은 일정을 넣습니다.\n- **다른 날… 에서 빠진 날짜** 펼친 날짜 목록에 금요일·다음 주 월요일도 차례대로 나옵니다.\n- **글자 인식이 더 정확하게 (맥)** 한 줄에 한국어·일본어가 섞이거나 일본어 줄이 엉뚱한 한글로 바뀌던 것을 바로 읽습니다.\n- **인식한 글에서 낱말 뜻 찾기** 인식 결과에서 낱말을 긁어 고르고 `⌘D` 를 누르면 그 낱말만 찾고, Esc 로 결과에 돌아옵니다.\n- **더 크고 또렷한 아이콘 (Windows)** 작업 표시줄·시작 메뉴에서 돛이 크게 보이고, 어두운 작업 표시줄에서도 아이콘 윤곽이 보입니다.",
+  "pub_date": "2026-12-04T15:38:19Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWFVIMWhPclZqQjJOT0w0cnk1Ym1TVjdFOG53WmNXK3l3clBxaTluRjdYbGNkMmxGQS9UMW5jZ3ExcE81TndFRjBrWDdEbGpuV0gyZlZ4MFo1bWVVWHpIc1dkREs0L3dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NzA1Njk2CWZpbGU6SmliLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuNgo0WmhJK1BGdGUvVlhkQ2w1bUk3NFBiazVCd0NDbHY3bCtOZnV0dU82S00yVWhBWkw1OCs0UU9MT1JJMUJwdldNS0hWajhqM1FtUUVwNDdKOWNwMHdEQT09Cg==",
-      "url": "https://github.com/onu-soft/jib-releases/releases/download/v0.2.6/Jib.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWFVIMWhPclZqQjZvcUVRbXh6b0F5ZVpUb0puTUpQemhDajlHb2M0eGEva0d5OWNwU3FDOHk0NmoxMTVESUpxUE0zSDRzbDhNdEttVFVDd3dKYnJ6Z2FnbTVHN01MSGc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzk4NjcwCWZpbGU6SmliLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuNwpCdUdzQWFIbUtuRXpMejZmd3dXWFozVUVHcXI2d0lUQ3M1T09hendoQVlSMlQ4VVZPakMxRHNzbkRLWXZIL0drZWExeXNVemZMZ0tjNnJMUVhQeFdCUT09Cg==",
+      "url": "https://github.com/onu-soft/jib-releases/releases/download/v0.2.7/Jib.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWFVIMWhPclZqQjJOT0w0cnk1Ym1TVjdFOG53WmNXK3l3clBxaTluRjdYbGNkMmxGQS9UMW5jZ3ExcE81TndFRjBrWDdEbGpuV0gyZlZ4MFo1bWVVWHpIc1dkREs0L3dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NzA1Njk2CWZpbGU6SmliLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuNgo0WmhJK1BGdGUvVlhkQ2w1bUk3NFBiazVCd0NDbHY3bCtOZnV0dU82S00yVWhBWkw1OCs0UU9MT1JJMUJwdldNS0hWajhqM1FtUUVwNDdKOWNwMHdEQT09Cg==",
-      "url": "https://github.com/onu-soft/jib-releases/releases/download/v0.2.6/Jib.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWFVIMWhPclZqQjZvcUVRbXh6b0F5ZVpUb0puTUpQemhDajlHb2M0eGEva0d5OWNwU3FDOHk0NmoxMTVESUpxUE0zSDRzbDhNdEttVFVDd3dKYnJ6Z2FnbTVHN01MSGc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzk4NjcwCWZpbGU6SmliLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuNwpCdUdzQWFIbUtuRXpMejZmd3dXWFozVUVHcXI2d0lUQ3M1T09hendoQVlSMlQ4VVZPakMxRHNzbkRLWXZIL0drZWExeXNVemZMZ0tjNnJMUVhQeFdCUT09Cg==",
+      "url": "https://github.com/onu-soft/jib-releases/releases/download/v0.2.7/Jib.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWFVIMWhPclZqQjQ5NmJscjJSUHlzdE5RdUI0TnRkRXVnbkoraTd5REZDOGtBSFpCczdJZU14VURRWnNyLzBTN2I1d2c2YXNselI5VGU2WkF2T0dJTC9od2hQei9rWUFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NzA2MzM0CWZpbGU6SmliXzAuMi42X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuNgpveW84blNja29kVnMxZitJUGNnZVk2bW1yVHRDQmNWcFo2UktRVUxrajNFNnQvcUc4RmxYNWt6SnVxRWhiZlBvWWJ6SnJJdTB2b1NZYzdmT0FaM2pDdz09Cg==",
-      "url": "https://github.com/onu-soft/jib-releases/releases/download/v0.2.6/Jib_0.2.6_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWFVIMWhPclZqQjFNTmpXT2xQd2tYdDRZYk85L0VhWWZESUdCTzJFemRtdGRiOWdCaDY3dEhzV0FyTXhZcEgrdHhaVkVYR1F4dE9Wb3IxMGMxVS8yeTA0anIvaUZiNVFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzk5MTUzCWZpbGU6SmliXzAuMi43X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuNwpkVzJMTkFLZlBBZDV0TkN4NTh4OE5YZldQREZMWmpTdGxqQ1ZsUmo1NS9CUG11cld0WEw5S05LcXZSVUZ5YTBDN1M2cisvemNiQjVaNnd5cUJmMmhCUT09Cg==",
+      "url": "https://github.com/onu-soft/jib-releases/releases/download/v0.2.7/Jib_0.2.7_x64-setup.exe"
     }
   }
 }
