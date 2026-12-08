@@ -1,19 +1,19 @@
 {
-  "version": "0.2.10",
-  "notes": "\n- **설정 검색** 설정 창 왼쪽 위 칸(`⌘F`)에서 찾으면 그 설정으로 바로 가서 밝혀 줍니다.\n- **설정 구역을 바꾸면 맨 위부터** 다른 구역으로 가도 앞 구역의 스크롤 자리에서 시작하던 것을 고쳤습니다.\n- **언어를 바꾸면 런처도 바로** 화면 언어를 바꾼 뒤 처음 연 런처의 명령 이름·공휴일이 예전 언어로 남던 것을 고쳤습니다.\n- **설정 › 일반 정리** 한 덩어리였던 설정을 런처 · 런처 첫 화면 · 할 일 · 집중 모드 · 창 관리 · 화면 기록으로 나눴습니다.\n\n- **대비 증가 설정을 따릅니다** 손쉬운 사용의 `대비 증가` 를 켜면 흐린 글자와 테두리가 또렷해집니다.\n- **Tab 을 눌러도 갇히지 않음** AI·뜻 찾기·QR 같은 화면에서 Tab 을 누른 뒤 Esc·화살표가 안 먹던 것을 고쳤습니다.\n- **한국어 줄바꿈** 긴 설명이 낱말 중간(`있 / 습니다`)에서 끊기지 않고 띄어쓰기에서 넘어갑니다.\n- **영어·일본어 화면의 일정 입력** 줄 이름(`Repeat` · `繰り返し`)이 옆 칩과 겹치던 것을 고쳤습니다.\n- **지우기는 두 번 눌러서** 설정의 단축키·창 전환 예외 지우기와 텔레그램 연결 해제도 한 번 더 눌러야 지워집니다.\n- **메모 저장 실패를 알림** 떠 있는 메모가 저장되지 않으면 바닥줄에 알리고 저절로 다시 저장합니다.\n- **긴 오류는 더 오래** 런처 아래쪽 오류 알림이 길이에 맞춰 최대 15초까지 남습니다.",
-  "pub_date": "2026-12-08T14:53:40Z",
+  "version": "0.2.11",
+  "notes": "\n- **런처를 가운데 둬도 단축키 안내** 런처를 화면 가운데로 옮기면 옆 단축키 안내가 켜지지 않던 것을 고쳤습니다. 자리가 좁으면 한 줄로 접어 보여 줍니다.",
+  "pub_date": "2026-12-08T16:08:13Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWFVIMWhPclZqQjE3UlpsSENyYzNHQUx0SkxUK0hrZGtnSUZodjl1eXpkMlF4c2taNEg0MjQ3bGJZNFNmbVdWU2ZXaERCaVJyVHVKcmFIaUhscVRyNnJ1OFBtYmlSSHdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQxNTkzCWZpbGU6SmliLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMTAKSkt4UGg2d0JKLzhhaU5uTVFVUDExSzhiVEdUTXBrTzBuTGxVR3pXb2dXVFo0eVdDN3dJQVdRN1dMVXBMWVBRVVNGZFFrV3ZQZjVROXNBUTJDRG5mQWc9PQo=",
-      "url": "https://github.com/onu-soft/jib-releases/releases/download/v0.2.10/Jib.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWFVIMWhPclZqQjkwNDlTNnd2TVEvLzUwNnpTVWJVdW1jOGxyTFpKVGQzY0Y2NXpBR3hxdHZMYmgzMGhKc1NZMXRBRExNMEZUZVpHQ2c1bWpnVzJ2OTNaNFB1TWd6NVFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQ2MDU4CWZpbGU6SmliLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMTEKVEJ5ZjJCS2dYZ2NVZ21aRjQ3WlFiL25Qa09Hd1c3eE82WDQ0dTNLK2dqRXRZS2Npek1IN1Bvc1h5VGNYRWdpRTBralpQRjFxbk9zQzVVSFk2THBSQ3c9PQo=",
+      "url": "https://github.com/onu-soft/jib-releases/releases/download/v0.2.11/Jib.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWFVIMWhPclZqQjE3UlpsSENyYzNHQUx0SkxUK0hrZGtnSUZodjl1eXpkMlF4c2taNEg0MjQ3bGJZNFNmbVdWU2ZXaERCaVJyVHVKcmFIaUhscVRyNnJ1OFBtYmlSSHdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQxNTkzCWZpbGU6SmliLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMTAKSkt4UGg2d0JKLzhhaU5uTVFVUDExSzhiVEdUTXBrTzBuTGxVR3pXb2dXVFo0eVdDN3dJQVdRN1dMVXBMWVBRVVNGZFFrV3ZQZjVROXNBUTJDRG5mQWc9PQo=",
-      "url": "https://github.com/onu-soft/jib-releases/releases/download/v0.2.10/Jib.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWFVIMWhPclZqQjkwNDlTNnd2TVEvLzUwNnpTVWJVdW1jOGxyTFpKVGQzY0Y2NXpBR3hxdHZMYmgzMGhKc1NZMXRBRExNMEZUZVpHQ2c1bWpnVzJ2OTNaNFB1TWd6NVFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQ2MDU4CWZpbGU6SmliLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMTEKVEJ5ZjJCS2dYZ2NVZ21aRjQ3WlFiL25Qa09Hd1c3eE82WDQ0dTNLK2dqRXRZS2Npek1IN1Bvc1h5VGNYRWdpRTBralpQRjFxbk9zQzVVSFk2THBSQ3c9PQo=",
+      "url": "https://github.com/onu-soft/jib-releases/releases/download/v0.2.11/Jib.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWFVIMWhPclZqQjhmNGJESHJqQmUrT3A4NmNsZnJqQW45L05MaUhoVVlVSmdiKzhPOHBudEFPdjh2TWpUMURTemRIWUJOWklzM1hzT3REbHVVSUZ5L3JZcmxZcjgyYlFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQyMTk2CWZpbGU6SmliXzAuMi4xMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjEwCno3V1gzOVp5VlNidC9OQS9HQ0FyeEpYZ1gzTjNhWC9qVldKQkFHdDB6c0JOdEhVWFlQRXRzeFk2Mkd4d1ZLRzR6YnRIWDJGZkdueVU2eVRmZURhekNnPT0K",
-      "url": "https://github.com/onu-soft/jib-releases/releases/download/v0.2.10/Jib_0.2.10_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWFVIMWhPclZqQjRYSkwrQlBLdHlUQU5lSm9pSDQ1d3pZNWtWbFF6d3FLVHN4c3JBcUdMa2xuQkVidy9EcDlNTjNjaGRpR2NhcnZXdnp6bDVxT0V0alVFUFQ1VGIzOFFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQ2NjE1CWZpbGU6SmliXzAuMi4xMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjExCk9CTEdTb2NqVmhOcXVHU1puYTI0TnpnUXc4L1JzNmRKeEp3bzVVNVJJR00zWkVmTERYY01GYzNCRHNnM2FHcnNCb3liWVRDZHlLQ0lSbHVzem1ybERnPT0K",
+      "url": "https://github.com/onu-soft/jib-releases/releases/download/v0.2.11/Jib_0.2.11_x64-setup.exe"
     }
   }
 }
