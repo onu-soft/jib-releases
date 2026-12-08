@@ -1,19 +1,19 @@
 {
-  "version": "0.2.9",
-  "notes": "\n- **클립보드 글 번역·뜻 찾기** 클립보드 기록(`⌘⇧V`)에서 글을 고르고 `⌘T` 로 번역, `⌘D` 로 뜻 찾기. 여러 줄도 줄바꿈 그대로 넘어갑니다.\n- **숙어·복합어를 한 덩어리로 (맥)** 문장 풀이에서 `take off` · `look forward to` · `as a matter of fact` 같은 숙어와 `日本語` · `乗り遅れて` · `勉強して` 같은 말을 쪼개지 않고 한 칩으로, 뜻도 숙어의 뜻으로.\n- **문맥에 맞는 뜻 (맥)** 문장 풀이에서 낱말을 고르면 사전 뜻 중 그 문장에 맞는 뜻을 골라 보여 줍니다(`take off my coat` → 벗다). 단어장 메모에도 그 낱말이 든 문장이 남습니다.\n- **더 좋은 읽기 목소리 (맥)** 받아 둔 프리미엄·고품질 목소리를 저절로 씁니다. 설정 › AI 의 `읽기 목소리` 에서 말마다 쓰는 목소리를 보고 `음성 관리 열기…` 로 더 받을 수 있습니다.\n- **클립보드 기록 모두 지우기** 클립보드 기록 화면의 `⌘K` 에서 바로(예전에는 설정에만). 고정한 것까지 지웁니다.\n- **긴 글도 낱말 풀이 (맥)** 뜻 찾기에 긴 영어·일본어 글을 넣어도 문장별로 나눠 낱말 칩이 나옵니다(예전에는 600자를 넘으면 번역만).\n- **글자 인식 화면의 `⌘T`·`⌘D`** 한글 입력 상태에서 눌러도 아무 일이 없던 것을 고쳤습니다. 아래 줄의 `번역`·`뜻` 글자가 어두워 안 보이던 것도.",
-  "pub_date": "2026-12-06T16:39:01Z",
+  "version": "0.2.10",
+  "notes": "\n- **설정 검색** 설정 창 왼쪽 위 칸(`⌘F`)에서 찾으면 그 설정으로 바로 가서 밝혀 줍니다.\n- **설정 구역을 바꾸면 맨 위부터** 다른 구역으로 가도 앞 구역의 스크롤 자리에서 시작하던 것을 고쳤습니다.\n- **언어를 바꾸면 런처도 바로** 화면 언어를 바꾼 뒤 처음 연 런처의 명령 이름·공휴일이 예전 언어로 남던 것을 고쳤습니다.\n- **설정 › 일반 정리** 한 덩어리였던 설정을 런처 · 런처 첫 화면 · 할 일 · 집중 모드 · 창 관리 · 화면 기록으로 나눴습니다.\n\n- **대비 증가 설정을 따릅니다** 손쉬운 사용의 `대비 증가` 를 켜면 흐린 글자와 테두리가 또렷해집니다.\n- **Tab 을 눌러도 갇히지 않음** AI·뜻 찾기·QR 같은 화면에서 Tab 을 누른 뒤 Esc·화살표가 안 먹던 것을 고쳤습니다.\n- **한국어 줄바꿈** 긴 설명이 낱말 중간(`있 / 습니다`)에서 끊기지 않고 띄어쓰기에서 넘어갑니다.\n- **영어·일본어 화면의 일정 입력** 줄 이름(`Repeat` · `繰り返し`)이 옆 칩과 겹치던 것을 고쳤습니다.\n- **지우기는 두 번 눌러서** 설정의 단축키·창 전환 예외 지우기와 텔레그램 연결 해제도 한 번 더 눌러야 지워집니다.\n- **메모 저장 실패를 알림** 떠 있는 메모가 저장되지 않으면 바닥줄에 알리고 저절로 다시 저장합니다.\n- **긴 오류는 더 오래** 런처 아래쪽 오류 알림이 길이에 맞춰 최대 15초까지 남습니다.",
+  "pub_date": "2026-12-08T14:53:40Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWFVIMWhPclZqQjhnQzVCenlUcFJ0dUt1bjRtaW51VEJqQzhheFJIUnNic1BxRGRPT24rUU1YKy9XTG1JeGdLck13YkVjUElLc241elF5M3M4YWZ3WWpQL2wzTWY3N0FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTc1MTEzCWZpbGU6SmliLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuOQpWWXRyNXdiU3FUVGhzZGVBZFA4SGpUS2UzaE10VDllZDdIWEJwTkJkYzFTTWJ4Uit0K1VIQmlhQ05lTGVmSEZnakZDKzVKTHlDbWVsMUlnNExwRktEZz09Cg==",
-      "url": "https://github.com/onu-soft/jib-releases/releases/download/v0.2.9/Jib.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWFVIMWhPclZqQjE3UlpsSENyYzNHQUx0SkxUK0hrZGtnSUZodjl1eXpkMlF4c2taNEg0MjQ3bGJZNFNmbVdWU2ZXaERCaVJyVHVKcmFIaUhscVRyNnJ1OFBtYmlSSHdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQxNTkzCWZpbGU6SmliLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMTAKSkt4UGg2d0JKLzhhaU5uTVFVUDExSzhiVEdUTXBrTzBuTGxVR3pXb2dXVFo0eVdDN3dJQVdRN1dMVXBMWVBRVVNGZFFrV3ZQZjVROXNBUTJDRG5mQWc9PQo=",
+      "url": "https://github.com/onu-soft/jib-releases/releases/download/v0.2.10/Jib.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWFVIMWhPclZqQjhnQzVCenlUcFJ0dUt1bjRtaW51VEJqQzhheFJIUnNic1BxRGRPT24rUU1YKy9XTG1JeGdLck13YkVjUElLc241elF5M3M4YWZ3WWpQL2wzTWY3N0FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTc1MTEzCWZpbGU6SmliLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuOQpWWXRyNXdiU3FUVGhzZGVBZFA4SGpUS2UzaE10VDllZDdIWEJwTkJkYzFTTWJ4Uit0K1VIQmlhQ05lTGVmSEZnakZDKzVKTHlDbWVsMUlnNExwRktEZz09Cg==",
-      "url": "https://github.com/onu-soft/jib-releases/releases/download/v0.2.9/Jib.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWFVIMWhPclZqQjE3UlpsSENyYzNHQUx0SkxUK0hrZGtnSUZodjl1eXpkMlF4c2taNEg0MjQ3bGJZNFNmbVdWU2ZXaERCaVJyVHVKcmFIaUhscVRyNnJ1OFBtYmlSSHdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQxNTkzCWZpbGU6SmliLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMTAKSkt4UGg2d0JKLzhhaU5uTVFVUDExSzhiVEdUTXBrTzBuTGxVR3pXb2dXVFo0eVdDN3dJQVdRN1dMVXBMWVBRVVNGZFFrV3ZQZjVROXNBUTJDRG5mQWc9PQo=",
+      "url": "https://github.com/onu-soft/jib-releases/releases/download/v0.2.10/Jib.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWFVIMWhPclZqQnhjdTZINE53ajk0SVdoR3BzRGV5bVkranNiVjU1aHUyQmxrZzMvTGYrdjhObU5MSVFNL1V2SkNhdzhxQ2ZXTEpIQUNWWGdXVFVJVk4xTkxRRCtYNHdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTc1MzE3CWZpbGU6SmliXzAuMi45X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuOQpMeXM4MGY0UkRaZWUyTmdEQVp6TGcwWW9VSEJsZWkwUTZxY2FIemVNdWVKb3AwR1FZblpseEZubDBQQlVTYjdLSkhPejBXRFE3RU4wdTFSZXphMHlDdz09Cg==",
-      "url": "https://github.com/onu-soft/jib-releases/releases/download/v0.2.9/Jib_0.2.9_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWFVIMWhPclZqQjhmNGJESHJqQmUrT3A4NmNsZnJqQW45L05MaUhoVVlVSmdiKzhPOHBudEFPdjh2TWpUMURTemRIWUJOWklzM1hzT3REbHVVSUZ5L3JZcmxZcjgyYlFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQyMTk2CWZpbGU6SmliXzAuMi4xMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjEwCno3V1gzOVp5VlNidC9OQS9HQ0FyeEpYZ1gzTjNhWC9qVldKQkFHdDB6c0JOdEhVWFlQRXRzeFk2Mkd4d1ZLRzR6YnRIWDJGZkdueVU2eVRmZURhekNnPT0K",
+      "url": "https://github.com/onu-soft/jib-releases/releases/download/v0.2.10/Jib_0.2.10_x64-setup.exe"
     }
   }
 }
