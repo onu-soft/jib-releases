@@ -1,19 +1,19 @@
 {
-  "version": "0.2.12",
-  "notes": "\n- **주요 뉴스** 런처를 열면 검색 칸 아래에 주요 기사 한 줄이 보이고, `뉴스 반도체` 처럼 치면 그 말의 최근 뉴스를 찾습니다.",
-  "pub_date": "2026-12-10T13:54:47Z",
+  "version": "0.2.13",
+  "notes": "\n- **Hoist · Purr · 모아메일과 함께** 세 앱이 설치되어 있으면 폴더는 Hoist 로, ⌘K `Purr 에서 열기` 로 터미널을, 메일 띠는 모아메일의 안 읽은 메일로 보여 줍니다.",
+  "pub_date": "2026-12-10T14:53:55Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWFVIMWhPclZqQjBRWWVnU2ZjS2xXRk1rNXdHQkJITkRrbHVxTVpyWnB0MnZUUE01WmxTZGxFMUZNcUdFZWx5QmNBOFZJK1FMbExsZGQycEoyTFQvVnIvZHJ1ZFBYbVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTEwODU2CWZpbGU6SmliLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMTIKa2c4OERkbG0rSzdpdG55aDY0MGVNdHptRW1RTFFPNVNWWUN2RmR2a3hWY3N0ckhjdXVvKzBJVEZJTlRxOWs4ekxpcFpTWjRkK0syU1FQSm1OM2VjQnc9PQo=",
-      "url": "https://github.com/onu-soft/jib-releases/releases/download/v0.2.12/Jib.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWFVIMWhPclZqQjZRc0RyS2x6ZHpkeC9NRGlySTdGdDc0SlE4Ly9WNTFJR0ZUUXhHdXRpc2RWOGNFbnU2L2w5S3lnQm5TVWk1T1ErM2lWa1BGaTVEVFdoS0E3TmRWVVFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTE0NDA3CWZpbGU6SmliLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMTMKNUFYeEN5Q1VHeCs4Y0Y0N1VFbkh2ZWpXSkllTkxqRjJlWTBCWHRMRzUwVjI5K01rbnB5STNLTnlxYjN5RUVmblo3RlBSTU5tQlBTY0RoU09BWXRmQVE9PQo=",
+      "url": "https://github.com/onu-soft/jib-releases/releases/download/v0.2.13/Jib.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWFVIMWhPclZqQjBRWWVnU2ZjS2xXRk1rNXdHQkJITkRrbHVxTVpyWnB0MnZUUE01WmxTZGxFMUZNcUdFZWx5QmNBOFZJK1FMbExsZGQycEoyTFQvVnIvZHJ1ZFBYbVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTEwODU2CWZpbGU6SmliLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMTIKa2c4OERkbG0rSzdpdG55aDY0MGVNdHptRW1RTFFPNVNWWUN2RmR2a3hWY3N0ckhjdXVvKzBJVEZJTlRxOWs4ekxpcFpTWjRkK0syU1FQSm1OM2VjQnc9PQo=",
-      "url": "https://github.com/onu-soft/jib-releases/releases/download/v0.2.12/Jib.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWFVIMWhPclZqQjZRc0RyS2x6ZHpkeC9NRGlySTdGdDc0SlE4Ly9WNTFJR0ZUUXhHdXRpc2RWOGNFbnU2L2w5S3lnQm5TVWk1T1ErM2lWa1BGaTVEVFdoS0E3TmRWVVFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTE0NDA3CWZpbGU6SmliLmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMTMKNUFYeEN5Q1VHeCs4Y0Y0N1VFbkh2ZWpXSkllTkxqRjJlWTBCWHRMRzUwVjI5K01rbnB5STNLTnlxYjN5RUVmblo3RlBSTU5tQlBTY0RoU09BWXRmQVE9PQo=",
+      "url": "https://github.com/onu-soft/jib-releases/releases/download/v0.2.13/Jib.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWFVIMWhPclZqQnp1Q25DNkZET0xXcUFGYUZDcTR0RkRibUpDb3l5R1dGYmFlUXhuUk5hN2t1bXF0Q09kaXBlamNaNW5FK2JTNGpUTEh6TVg3N0hIZW5FL3dPbEppQUE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTExNjA0CWZpbGU6SmliXzAuMi4xMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjEyCmdaUS9QSFM1TU1CZGdPUklaOUcyYndWdzNUVTFvUXpqdXZuWlJUWnRqaWRGUlcwZ1RBc09RK0syL25Tam9qbnNpRkdMVmdGdGRZRGlBY0dNdmdMY0FnPT0K",
-      "url": "https://github.com/onu-soft/jib-releases/releases/download/v0.2.12/Jib_0.2.12_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWFVIMWhPclZqQjAreVNBZGwwOXFDOE9BVmxHdjlxeWFZVlpiTll0QlhQTTNtVDJKS1FUWmFwTU1pQ0tEampjRDNGWFY2OHY1WDE2cmNJMG04K3IzekM4WFhLb0xHenc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTE1NTE1CWZpbGU6SmliXzAuMi4xM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjEzCk8wVVVuU1VwTVBoZjdKSElLU0l6MUUwQWhFTmhxT2ZwTWVTYkVkMTRiRUNucTJDV1hHSFh5ZmIrMFJpc3BJNkJPMDVzelV6YjdEL1pERGh4UVEwaUFBPT0K",
+      "url": "https://github.com/onu-soft/jib-releases/releases/download/v0.2.13/Jib_0.2.13_x64-setup.exe"
     }
   }
 }
